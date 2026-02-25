@@ -2,28 +2,64 @@
 
 ## Objective
 
-Perform data cleaning and exploratory data analysis on the Titanic dataset to identify patterns and relationships.
+To perform data cleaning and exploratory data analysis (EDA) in order to identify patterns, trends, and relationships within the dataset.
 
 ## Dataset
 
 Titanic passenger dataset.
+The dataset contains information about passengers such as age, gender, passenger class, fare, and survival status.
 
-## Steps Performed
+## Data Cleaning
 
-- Checked missing values
-- Cleaned age and embarked columns
-- Analyzed survival patterns
-- Visualized relationships between variables
+- Identified missing values in the dataset.
+- Filled missing age values using the median.
+- Filled missing embarked values using the mode.
+- Ensured the dataset was suitable for analysis.
 
-## Key Insights
+## Exploratory Data Analysis
 
-- Females had higher survival rate
-- Higher class passengers survived more
-- Younger passengers had better survival chances
+The following analyses and visualizations were performed:
 
-## Tools Used
+- Survival count analysis
+- Survival comparison by gender
+- Survival comparison by passenger class
+- Age distribution analysis
+
+## Output
+
+The following visualizations were generated and saved in the `output/` folder:
+
+- Survival count plot
+- Survival by gender plot
+- Survival by passenger class plot
+- Age distribution histogram
+
+## Tools & Technologies
 
 - Python
 - Pandas
 - Matplotlib
 - Seaborn
+
+## Folder Structure
+
+Task02/
+├── data/
+│ └── titanic.csv
+├── output/
+│ ├── survival_count.png
+│ ├── survival_by_gender.png
+│ ├── survival_by_class.png
+│ └── age_distribution.png
+├── task02_eda.py
+└── README.md
+
+## Key Insights
+
+- Female passengers had a higher survival rate.
+- Passengers in higher classes were more likely to survive.
+- Age played a significant role in survival probability.
+
+## Conclusion
+
+This task highlights the importance of data cleaning and exploratory analysis in understanding datasets before applying machine learning models.
